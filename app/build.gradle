@@ -99,8 +99,8 @@ dependencies {
     api("com.airbnb.android:lottie:6.7.1")
 
 //    'ViewModel & LiveData' dependency...
-    api("androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.0")
-    api("androidx.lifecycle:lifecycle-livedata-ktx:2.11.0")
+    api("androidx.lifecycle:lifecycle-viewmodel-ktx:2.11.1")
+    api("androidx.lifecycle:lifecycle-livedata-ktx:2.11.1")
 
 //    'CircularImageView' dependency...
     api("com.github.AtifSayings:CircularImageView:1.0.2")
@@ -127,6 +127,6 @@ dependencies {
     ksp("com.google.dagger:hilt-android-compiler:2.60.1")
 
 //    "Firebase" dependencies...
-    api platform("com.google.firebase:firebase-bom:35.0.2")
+    api platform("com.google.firebase:firebase-bom:35.2.0")
     api("com.google.firebase:firebase-config")
 }
