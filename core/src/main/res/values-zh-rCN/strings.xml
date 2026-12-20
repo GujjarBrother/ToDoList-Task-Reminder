@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">您将成功登录。</string>
     <string name="tasks_text">任务</string>
     <string name="personal_text">个人的</string>
-    <string name="work_text">工作</string>
     <string name="add_todo_task_text">添加待办事项任务</string>
     <string name="title_hint">标题</string>
     <string name="description_hint">描述</string>

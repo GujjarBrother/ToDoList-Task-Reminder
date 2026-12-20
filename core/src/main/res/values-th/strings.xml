@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">คุณลงชื่อเข้าใช้สำเร็จ</string>
     <string name="tasks_text">งาน</string>
     <string name="personal_text">ส่วนตัว</string>
-    <string name="work_text">งาน</string>
     <string name="add_todo_task_text">เพิ่มงานที่ต้องทำ</string>
     <string name="title_hint">ชื่อ</string>
     <string name="description_hint">คำอธิบาย</string>

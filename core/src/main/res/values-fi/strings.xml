@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Olet kirjautumassa onnistuneesti.</string>
     <string name="tasks_text">Tehtävät</string>
     <string name="personal_text">Henkilökohtainen</string>
-    <string name="work_text">Työ</string>
     <string name="add_todo_task_text">Lisää TODO -tehtävä</string>
     <string name="title_hint">Otsikko</string>
     <string name="description_hint">Kuvaus</string>

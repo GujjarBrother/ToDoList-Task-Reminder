@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Ungena ngemvume ngempumelelo.</string>
     <string name="tasks_text">Imisebenzi</string>
     <string name="personal_text">-Phathelene nomuntu</string>
-    <string name="work_text">Umsebenzi</string>
     <string name="add_todo_task_text">Faka umsebenzi we-todo</string>
     <string name="title_hint">Ibizo</string>
     <string name="description_hint">Ukufanisa</string>

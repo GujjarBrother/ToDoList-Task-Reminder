@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Bạn đang đăng nhập thành công.</string>
     <string name="tasks_text">Nhiệm vụ</string>
     <string name="personal_text">Riêng tư</string>
-    <string name="work_text">Công việc</string>
     <string name="add_todo_task_text">Thêm nhiệm vụ TODO</string>
     <string name="title_hint">Tiêu đề</string>
     <string name="description_hint">Sự miêu tả</string>

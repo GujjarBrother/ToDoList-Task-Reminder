@@ -34,11 +34,11 @@ class Application : Application() {
         super.onCreate()
 
         try {
-            FirebaseApp.initializeApp(this)
+            val firebaseApp = FirebaseApp.initializeApp(this)
+            if (firebaseApp != null)
+                fetchRemoteConfig.fetchRemoteConfigValues()
         } catch (_: Exception) {
         }
-
-        fetchRemoteConfig.fetchRemoteConfigValues()
 
         changeAppMode(prefs.isDarkModeEnable)
 

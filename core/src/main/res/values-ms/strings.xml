@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Anda berjaya masuk.</string>
     <string name="tasks_text">Tugas</string>
     <string name="personal_text">Peribadi</string>
-    <string name="work_text">Bekerja</string>
     <string name="add_todo_task_text">Tambah tugas Todo</string>
     <string name="title_hint">Tajuk</string>
     <string name="description_hint">Penerangan</string>

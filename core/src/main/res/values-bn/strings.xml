@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">আপনি সফলভাবে সাইন ইন করছেন।</string>
     <string name="tasks_text">কার্য</string>
     <string name="personal_text">ব্যক্তিগত</string>
-    <string name="work_text">কাজ</string>
     <string name="add_todo_task_text">টোডো টাস্ক যুক্ত করুন</string>
     <string name="title_hint">শিরোনাম</string>
     <string name="description_hint">বর্ণনা</string>

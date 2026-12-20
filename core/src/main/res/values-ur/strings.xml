@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">آپ کامیابی کے ساتھ سائن ان ہیں۔</string>
     <string name="tasks_text">کام</string>
     <string name="personal_text">ذاتی</string>
-    <string name="work_text">کام</string>
     <string name="add_todo_task_text">ٹوڈو ٹاسک شامل کریں</string>
     <string name="title_hint">عنوان</string>
     <string name="description_hint">تفصیل</string>

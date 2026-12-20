@@ -23,8 +23,7 @@ class FetchRemoteConfig @Inject constructor() {
         remoteConfig.apply {
             setConfigSettingsAsync(remoteConfigSettings)
             setDefaultsAsync(R.xml.remote_config_defaults)
-            fetchAndActivate()
-                .addOnCompleteListener {
+            fetchAndActivate().addOnCompleteListener {
                     if (it.isSuccessful) assignRemoteValues()
                 }
         }

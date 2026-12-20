@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Estás inicio de sesión con éxito.</string>
     <string name="tasks_text">Tareas</string>
     <string name="personal_text">Personal</string>
-    <string name="work_text">Trabajar</string>
     <string name="add_todo_task_text">Agregar tarea de TODO</string>
     <string name="title_hint">Título</string>
     <string name="description_hint">Descripción</string>

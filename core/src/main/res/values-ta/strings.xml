@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">நீங்கள் வெற்றிகரமாக உள்நுழைகிறீர்கள்.</string>
     <string name="tasks_text">பணிகள்</string>
     <string name="personal_text">தனிப்பட்ட</string>
-    <string name="work_text">வேலை</string>
     <string name="add_todo_task_text">டோடோ பணியைச் சேர்க்கவும்</string>
     <string name="title_hint">தலைப்பு</string>
     <string name="description_hint">விளக்கம்</string>

@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">आपण यशस्वीरित्या साइन-इन आहात.</string>
     <string name="tasks_text">कार्ये</string>
     <string name="personal_text">वैयक्तिक</string>
-    <string name="work_text">काम</string>
     <string name="add_todo_task_text">टोडो टास्क जोडा</string>
     <string name="title_hint">शीर्षक</string>
     <string name="description_hint">वर्णन</string>

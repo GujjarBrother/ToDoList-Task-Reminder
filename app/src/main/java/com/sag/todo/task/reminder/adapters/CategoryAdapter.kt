@@ -37,8 +37,7 @@ class CategoryAdapter(
                     }
                     TasksCategories.PERSONAL_CATEGORY.ordinal -> categoryNameTV.text = root.context.getString(
                         CoreR.string.personal_text)
-                    TasksCategories.WORK_CATEGORY.ordinal -> categoryNameTV.text = root.context.getString(
-                        CoreR.string.work_text)
+                    TasksCategories.OFFICIAL_CATEGORY.ordinal -> categoryNameTV.text = root.context.getString(CoreR.string.official_text)
                 }
             } else if (forWhichInvoked.equals(other = "Gender", ignoreCase = true)) {
                 when (item) {

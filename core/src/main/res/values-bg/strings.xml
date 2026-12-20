@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Вие сте успешно вписване.</string>
     <string name="tasks_text">Задачи</string>
     <string name="personal_text">Личен</string>
-    <string name="work_text">Работа</string>
     <string name="add_todo_task_text">Добавете задачата на Todo</string>
     <string name="title_hint">Заглавие</string>
     <string name="description_hint">Описание</string>

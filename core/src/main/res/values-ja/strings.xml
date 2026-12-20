@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">サインインに成功します。</string>
     <string name="tasks_text">タスク</string>
     <string name="personal_text">個人的</string>
-    <string name="work_text">仕事</string>
     <string name="add_todo_task_text">todoタスクを追加します</string>
     <string name="title_hint">タイトル</string>
     <string name="description_hint">説明</string>
