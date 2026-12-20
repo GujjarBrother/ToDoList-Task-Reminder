@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Jste úspěšně přihlášeni.</string>
     <string name="tasks_text">Úkoly</string>
     <string name="personal_text">Osobní</string>
-    <string name="work_text">Práce</string>
     <string name="add_todo_task_text">Přidat úkol todo</string>
     <string name="title_hint">Titul</string>
     <string name="description_hint">Popis</string>

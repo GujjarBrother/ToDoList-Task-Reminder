@@ -429,8 +429,8 @@ class AllTasksFragment : BaseFragment(), View.OnClickListener {
                 timeTIL.editText?.setText(toDoTask.time)
                 if (toDoTask.category == TasksCategories.DEFAULT_CATEGORY.ordinal || toDoTask.category == TasksCategories.PERSONAL_CATEGORY.ordinal)
                     selectCategoryBtn.text = getString(CoreR.string.personal_text)
-                else if (toDoTask.category == TasksCategories.WORK_CATEGORY.ordinal)
-                    selectCategoryBtn.text = getString(CoreR.string.work_text)
+                else if (toDoTask.category == TasksCategories.OFFICIAL_CATEGORY.ordinal)
+                    selectCategoryBtn.text = getString(CoreR.string.official_text)
                 selectCategoryBtn.setTextColor(fragmentContext.getColorResource(CoreR.color.blackColor))
                 saveAndUpdateBtn.text = getString(CoreR.string.update_text)
             }
@@ -595,7 +595,7 @@ class AllTasksFragment : BaseFragment(), View.OnClickListener {
         toDoTask: ToDoTask,
         isForUpdate: Boolean = false
     ) {
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S)
             if (alarmManager.canScheduleExactAlarms())
                 scheduleReminder(completeDateAndTimeDate, toDoTask, isForUpdate)
             else
@@ -603,9 +603,8 @@ class AllTasksFragment : BaseFragment(), View.OnClickListener {
                     data = "package:${fragmentContext.packageName}".toUri()
                     startActivity(this)
                 }
-        } else {
+        else
             scheduleReminder(completeDateAndTimeDate, toDoTask, isForUpdate)
-        }
     }
 
     private fun scheduleReminder(
@@ -644,34 +643,31 @@ class AllTasksFragment : BaseFragment(), View.OnClickListener {
         categoryArrayList.apply {
             add(TasksCategories.DEFAULT_CATEGORY.ordinal)
             add(TasksCategories.PERSONAL_CATEGORY.ordinal)
-            add(TasksCategories.WORK_CATEGORY.ordinal)
+            add(TasksCategories.OFFICIAL_CATEGORY.ordinal)
             if (isForUpdateTask) removeAt(0)
         }
 
         val categoryAdapter = CategoryAdapter("Category", prefs) { category, _ ->
-            if (category == TasksCategories.DEFAULT_CATEGORY.ordinal || category == TasksCategories.PERSONAL_CATEGORY.ordinal) {
+            if (category == TasksCategories.DEFAULT_CATEGORY.ordinal || category == TasksCategories.PERSONAL_CATEGORY.ordinal)
                 this.category = TasksCategories.PERSONAL_CATEGORY.ordinal
-            } else if (category == TasksCategories.WORK_CATEGORY.ordinal) {
-                this.category = TasksCategories.WORK_CATEGORY.ordinal
-            }
+            else if (category == TasksCategories.OFFICIAL_CATEGORY.ordinal)
+                this.category = TasksCategories.OFFICIAL_CATEGORY.ordinal
 
             addAndUpdateTasksDialogLayoutBinding.apply {
                 if ((category == TasksCategories.DEFAULT_CATEGORY.ordinal)) {
-                    selectCategoryBtn.text =
-                        fragmentContext.getString(CoreR.string.select_category_text)
+                    selectCategoryBtn.text = fragmentContext.getString(CoreR.string.select_category_text)
                     selectCategoryBtn.setTextColor(fragmentContext.getColorResource(CoreR.color.subColor))
                 } else if ((category == TasksCategories.PERSONAL_CATEGORY.ordinal)) {
                     selectCategoryBtn.text = fragmentContext.getString(CoreR.string.personal_text)
                     selectCategoryBtn.setTextColor(fragmentContext.getColorResource(CoreR.color.blackAndWhiteViewsColor))
-                } else if ((category == TasksCategories.WORK_CATEGORY.ordinal)) {
-                    selectCategoryBtn.text = fragmentContext.getString(CoreR.string.work_text)
+                } else if ((category == TasksCategories.OFFICIAL_CATEGORY.ordinal)) {
+                    selectCategoryBtn.text = fragmentContext.getString(CoreR.string.official_text)
                     selectCategoryBtn.setTextColor(fragmentContext.getColorResource(CoreR.color.blackAndWhiteViewsColor))
                 }
             }
 
-            if (popupWindow.isShowing) {
+            if (popupWindow.isShowing)
                 popupWindow.dismiss()
-            }
         }
         customPopupMenuLayoutBinding.customPopUpMenuRV.adapter = categoryAdapter
         categoryAdapter.submitList(categoryArrayList)

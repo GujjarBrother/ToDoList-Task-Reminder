@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Sikeresen jelentkezik be.</string>
     <string name="tasks_text">Feladatok</string>
     <string name="personal_text">Személyes</string>
-    <string name="work_text">Munka</string>
     <string name="add_todo_task_text">Adja hozzá a TODO feladatot</string>
     <string name="title_hint">Cím</string>
     <string name="description_hint">Leírás</string>

@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Başarılı bir şekilde oturum açıyorsunuz.</string>
     <string name="tasks_text">Görevler</string>
     <string name="personal_text">Kişisel</string>
-    <string name="work_text">İş</string>
     <string name="add_todo_task_text">Todo görevi ekle</string>
     <string name="title_hint">Başlık</string>
     <string name="description_hint">Tanım</string>

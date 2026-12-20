@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">شما با موفقیت وارد سیستم می شوید.</string>
     <string name="tasks_text">وظایف</string>
     <string name="personal_text">شخصی</string>
-    <string name="work_text">کار</string>
     <string name="add_todo_task_text">کار TODO را اضافه کنید</string>
     <string name="title_hint">عنوان</string>
     <string name="description_hint">شرح</string>

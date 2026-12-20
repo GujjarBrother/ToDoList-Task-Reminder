@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">మీరు విజయవంతంగా సైన్ ఇన్ చేస్తున్నారు.</string>
     <string name="tasks_text">పనులు</string>
     <string name="personal_text">వ్యక్తిగత</string>
-    <string name="work_text">పని</string>
     <string name="add_todo_task_text">టోడో పనిని జోడించండి</string>
     <string name="title_hint">శీర్షిక</string>
     <string name="description_hint">వివరణ</string>

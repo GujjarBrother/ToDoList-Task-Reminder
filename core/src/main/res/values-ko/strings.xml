@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">당신은 성공적으로 로그인합니다.</string>
     <string name="tasks_text">작업</string>
     <string name="personal_text">개인의</string>
-    <string name="work_text">일하다</string>
     <string name="add_todo_task_text">TODO 작업을 추가하십시오</string>
     <string name="title_hint">제목</string>
     <string name="description_hint">설명</string>

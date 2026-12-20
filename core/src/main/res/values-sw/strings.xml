@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Umeingia kwa mafanikio.</string>
     <string name="tasks_text">Kazi</string>
     <string name="personal_text">Binafsi</string>
-    <string name="work_text">Kazi</string>
     <string name="add_todo_task_text">Ongeza kazi ya TODO</string>
     <string name="title_hint">Kichwa</string>
     <string name="description_hint">Maelezo</string>

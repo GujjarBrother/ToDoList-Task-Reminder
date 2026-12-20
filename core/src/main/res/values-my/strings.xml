@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">သင်အောင်မြင်စွာဝင်ပါ။</string>
     <string name="tasks_text">လုပ်ငန်းတာဝန်များ</string>
     <string name="personal_text">မိမိပုဂ္ဂိုလ်ရေး</string>
-    <string name="work_text">အလုပ်</string>
     <string name="add_todo_task_text">TOO လုပ်ငန်းတာဝန်ကိုထည့်ပါ</string>
     <string name="title_hint">ဘဲှ့</string>
     <string name="description_hint">ဖေါ်ပြချက်</string>

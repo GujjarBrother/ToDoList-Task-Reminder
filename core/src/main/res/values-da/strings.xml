@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Du er tilmeldt med succes.</string>
     <string name="tasks_text">Opgaver</string>
     <string name="personal_text">Personlig</string>
-    <string name="work_text">Arbejde</string>
     <string name="add_todo_task_text">Tilføj TODO -opgave</string>
     <string name="title_hint">Titel</string>
     <string name="description_hint">Beskrivelse</string>

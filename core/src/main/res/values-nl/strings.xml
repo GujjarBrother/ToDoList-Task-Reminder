@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Je bent met succes aanmeld.</string>
     <string name="tasks_text">Taken</string>
     <string name="personal_text">Persoonlijk</string>
-    <string name="work_text">Werk</string>
     <string name="add_todo_task_text">ToDo -taak toevoegen</string>
     <string name="title_hint">Titel</string>
     <string name="description_hint">Beschrijving</string>

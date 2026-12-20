@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Ви ввійшли успішно.</string>
     <string name="tasks_text">Завдання</string>
     <string name="personal_text">Особистий</string>
-    <string name="work_text">Працювати</string>
     <string name="add_todo_task_text">Додайте завдання TODO</string>
     <string name="title_hint">Титул</string>
     <string name="description_hint">Опис</string>

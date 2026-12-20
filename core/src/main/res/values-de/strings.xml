@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">Sie haben sich erfolgreich angemeldet.</string>
     <string name="tasks_text">Aufgaben</string>
     <string name="personal_text">Persönlich</string>
-    <string name="work_text">Arbeiten</string>
     <string name="add_todo_task_text">Fügen Sie die Todo -Aufgabe hinzu</string>
     <string name="title_hint">Titel</string>
     <string name="description_hint">Beschreibung</string>

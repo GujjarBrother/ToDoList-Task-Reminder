@@ -19,7 +19,6 @@
     <string name="sign_in_successfully_toast_message_text">אתה נכנס בהצלחה.</string>
     <string name="tasks_text">משימות</string>
     <string name="personal_text">אִישִׁי</string>
-    <string name="work_text">עֲבוֹדָה</string>
     <string name="add_todo_task_text">הוסף משימת TODO</string>
     <string name="title_hint">כּוֹתֶרֶת</string>
     <string name="description_hint">תֵאוּר</string>

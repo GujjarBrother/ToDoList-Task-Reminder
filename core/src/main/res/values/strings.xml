@@ -20,7 +20,7 @@
     <string name="sign_in_successfully_toast_message_text">You are Sign-In successfully.</string>
     <string name="tasks_text">Tasks</string>
     <string name="personal_text">Personal</string>
-    <string name="work_text">Work</string>
+    <string name="official_text">Official</string>
     <string name="add_todo_task_text">Add todo task</string>
     <string name="title_hint">Title</string>
     <string name="description_hint">Description</string>
